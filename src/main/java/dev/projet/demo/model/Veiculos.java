@@ -13,7 +13,7 @@ public class Veiculos {
     private Long id;
     private String marca;
     private String modelo;
-    private LocalDate anoDeFabricacao;
+    private Integer anoDeFabricacao;
     private String cor;
     private Double preco;
     private String tipoDeVeiculo;
@@ -21,7 +21,7 @@ public class Veiculos {
     public Veiculos() {
     }
 
-    public Veiculos(Long id, String marca, String modelo, LocalDate anoDeFabricacao, String cor, double preco, String tipoDeVeiculo) {
+    public Veiculos(Long id, String marca, String modelo, Integer anoDeFabricacao, String cor, double preco, String tipoDeVeiculo) {
         this.id = id;
         this.marca = marca;
         this.modelo = modelo;
@@ -55,11 +55,11 @@ public class Veiculos {
         this.modelo = modelo;
     }
 
-    public LocalDate getAnoDeFabricacao() {
+    public Integer getAnoDeFabricacao() {
         return anoDeFabricacao;
     }
 
-    public void setAnoDeFabricacao(LocalDate anoDeFabricacao) {
+    public void setAnoDeFabricacao(Integer anoDeFabricacao) {
         this.anoDeFabricacao = anoDeFabricacao;
     }
 
